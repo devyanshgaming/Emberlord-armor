@@ -1,0 +1,15 @@
+name: EmberLord
+version: 1.0.0
+main: com.orangemc.emberlord.EmberLordPlugin
+api-version: '1.21'
+author: OrangeMC
+description: OrangeMC Ember Lord legendary armor set.
+commands:
+  emberlord:
+    description: Give Ember Lord armor and manage the plugin.
+    usage: /emberlord <give|piece|reload>
+    permission: emberlord.admin
+permissions:
+  emberlord.admin:
+    description: Allows Ember Lord administration commands.
+    default: op
